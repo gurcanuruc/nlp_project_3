@@ -16,4 +16,3 @@ python summarize.py --chunk-tokens 2500 --part-tokens 8000
 python summarize.py --chunk-tokens 1500 --shuffle
 ```
 
-Results are saved as results_*.json (copies used in the report are in `results/`). The technical report is in `report.pdf`.
