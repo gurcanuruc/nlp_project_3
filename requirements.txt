@@ -1,0 +1,4 @@
+ollama
+datasets
+rouge_score
+transformers
